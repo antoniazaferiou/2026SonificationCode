@@ -1,5 +1,5 @@
 # 2026SonificationCode
-This repository contains Max-MSP code for sonified biofeedback for the NSF CAREER grant (Award Number: 1944207). 
+This repository contains Max-MSP code for sonified biofeedback for the NSF CAREER grant (Award Number: 1944207). Code was developed by undergraduate "Artist in Residence" Richard Toothill. Design input from Antonia Zaferiou, Zahava Hirsch, Rafael Batya, and Rachel Mazorow.  
 
 # Sonification with Max-MSP 9
 # Required Installations

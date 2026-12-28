@@ -1,0 +1,11 @@
+{
+    "items": [ "BBC Symphony Orchestra"],
+    "plugins": {
+        "0": {
+            "name": "BBC Symphony Orchestra",
+            "items": [ "No Preset" ],
+            "vstpath": "C:/Program Files/Common Files/VST3/BBC Symphony Orchestra (64 Bit).vst3",
+            "presets": {            }
+        }
+    }
+}

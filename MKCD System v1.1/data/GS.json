@@ -1,0 +1,17 @@
+{
+    "io": {
+        "max": 4,
+        "items": [ "n/a", 1, 2, 3, 4 ],
+        "defaultPath": "",
+        "datas": {
+            "count": 4
+        },
+        "OSC": "f f f f"
+    },
+    "mods": {
+        "codes": [ "m1", "m2", "m3", "m4", "m5", "m6" ],
+        "count": 6
+    },
+    "defaultPreset": "",
+    "version": "1.1"
+}

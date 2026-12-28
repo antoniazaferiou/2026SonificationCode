@@ -1,0 +1,48 @@
+{
+    "name": "MKCD System v1.1",
+    "version": 1,
+    "creationdate": 3836643136,
+    "modificationdate": 3879759224,
+    "viewrect": [ 24.0, 106.0, 300.0, 500.0 ],
+    "autoorganize": 1,
+    "hideprojectwindow": 0,
+    "showdependencies": 1,
+    "autolocalize": 0,
+    "contents": {
+        "patchers": {
+            "system design.maxpat": {
+                "kind": "patcher",
+                "local": 1,
+                "toplevel": 1
+            }
+        },
+        "media": {        },
+        "code": {
+            "filehelper.js": {
+                "kind": "javascript",
+                "local": 1
+            }
+        },
+        "data": {
+            "GS.json": {
+                "kind": "json",
+                "local": 1
+            },
+            "pluginPresets.json": {
+                "kind": "json",
+                "local": 1
+            }
+        },
+        "externals": {        }
+    },
+    "layout": {    },
+    "searchpath": {    },
+    "detailsvisible": 0,
+    "amxdtype": 0,
+    "readonly": 0,
+    "devpathtype": 0,
+    "devpath": ".",
+    "sortmode": 0,
+    "viewmode": 0,
+    "includepackages": 0
+}
